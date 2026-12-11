@@ -1,0 +1,8 @@
+{
+  "name": "Citizen Information Search Portal",
+  "description": "Public information search portal connected to Google Sheets for looking up citizen records by name or mobile number.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
